@@ -1,0 +1,60 @@
+{
+  "item": {
+    "id": "com.chenhai.fogpost",
+    "restype": "quick_app",
+    "name": "雾港来信",
+    "description": "暴雨夜，父亲留下的一封信把你带回雾港。值班室里挂着一件雨衣，机修间里有个上锁的工具箱。找到铜钥匙，点亮灯塔，你就能沿着邮路走进两个时空，搭上开往昨天的列车。\n\n在 13 章故事里调查物件、拼起线索，探索 25 个结局。卡住时可以点「带路」寻找方向。想歇一歇，就回海边小屋种菜、养宠、钓鱼，或乘船去群岛。支持三档字号、手动存档和震动开关。\n\n首次启动时，手环经你同意后在本机生成 12 位设备码。用手机打开「激活与帮助」，提交兑换密钥和设备码，再将领取的 10 位激活码输入手环。激活后可离线游玩，无需加群。\n\n同一设备码可用原密钥找回激活码，不重复占用名额。新设备码需要剩余名额。游戏进度仅保存在手环上，找回授权不会恢复存档。升级遇到签名冲突或提示清除数据时，请取消操作。\nPR 标题\n复制\n提交快应用《雾港来信》7.1.2\nPR 正文\n复制\n《雾港来信》是手环上的像素剧情解谜与小镇生活游戏。资源 ID：com.chenhai.fogpost，版本 7.1.2，versionCode 33。使用自有证书签名的 Vela Release 包，不依赖其他插件。预览图来自模拟运行画面。\n\n审核步骤：首次启动同意设备标识在本机用于生成设备码和核验授权。访问 https://band.ocecho.top/fogpost/ ，验证审核专用兑换密钥，输入 12 位设备码，确认领取后在手环输入 10 位激活码。审核使用与玩家相同的完整版本，专用密钥按审核团队指定的非公开方式提供。无需加群。使用自建兑换页，不是 AstroBox 自动授权。\n\n试玩建议：首页 → 开始故事 → 走进值班室 → 提示 → 返回。调查雨衣，拿到铜钥匙后点「带路」，前往机修间查看工具箱。在值班室还可以点「提示 → 看小提示 → 揭晓答案 → 返回调查」，检查底部主按钮的位置。首页可进入小镇、家园、邮局和群岛。字号、震动和动效在设置中调整。\n\n隐私政策：https://band.ocecho.top/fogpost/#privacy 。原始设备标识不上传，网页提交的设备码用于绑定与找回。",
+    "preview": [
+      "media/42591.png",
+      "media/42590.png",
+      "media/42589.png"
+    ],
+    "icon": "media/42550.png",
+    "cover": "media/42592.png",
+    "author": [
+      {
+        "name": "ch666",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环9.rpk",
+      "versionCode": 33
+    },
+    "xmb11nfc": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环10及11.rpk",
+      "versionCode": 33
+    },
+    "xmb11": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环10及11.rpk",
+      "versionCode": 33
+    },
+    "xmb10p": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环9Pro及10Pro.rpk",
+      "versionCode": 33
+    },
+    "xmb10nfc": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环10及11.rpk",
+      "versionCode": 33
+    },
+    "xmb10": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环10及11.rpk",
+      "versionCode": 33
+    },
+    "xmb9p": {
+      "version": "7.1.2",
+      "file_name": "downloads/雾港来信-7.1.2-小米手环9Pro及10Pro.rpk",
+      "versionCode": 33
+    }
+  },
+  "ext": {}
+}
